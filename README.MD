@@ -11,7 +11,8 @@
 
 PulseDesk is a full-stack AI-powered ticketing system that ingests user comments from multiple source channels, analyzes their intent and sentiment using Hugging Face models, and automatically generates prioritized support tickets. It is designed for support teams that want to eliminate manual ticket triage and reduce response time.
 
-**Live app:** [https://pulsedesk-production-18ba.up.railway.app](https://pulsedesk-production-18ba.up.railway.app)
+**Live app (Vercel, this fork):** [https://pulsedesk-ai-ticketing.vercel.app](https://pulsedesk-ai-ticketing.vercel.app)
+**Live app (Railway, upstream):** [https://pulsedesk-production-18ba.up.railway.app](https://pulsedesk-production-18ba.up.railway.app)
 
 ---
 
