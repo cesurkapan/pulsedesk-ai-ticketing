@@ -15,6 +15,9 @@ public class HttpClientConfig {
     @Value("${ai.huggingface.token}")
     private String huggingFaceToken;
 
+    @Value("${ai.base-url}")
+    private String aiBaseUrl;
+
     @Bean
     public ObjectMapper objectMapper() {
         return new ObjectMapper();
@@ -26,7 +29,7 @@ public class HttpClientConfig {
             groups
                     .filterByName("huggingFace")
                     .forEachClient((g, builder) -> {
-                        builder.baseUrl("https://router.huggingface.co/v1")
+                        builder.baseUrl(aiBaseUrl)
                                 .defaultHeader("Authorization", "Bearer " + huggingFaceToken)
                                 .build();
                     });
