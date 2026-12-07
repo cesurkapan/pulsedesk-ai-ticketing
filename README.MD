@@ -2,6 +2,8 @@
 
 > AI-powered support ticketing. From raw user comments to structured tickets in seconds.
 
+> **About this repository:** PulseDesk was originally created by [Yusuf Kaya](https://github.com/Yusufgoobrr) ([upstream repo](https://github.com/Yusufgoobrr/pulsedesk-ai-ticketing)) and is released under the MIT License. This fork, maintained by [Cesur Kapan](https://github.com/cesurkapan), keeps the full commit history and adds a Vercel deployment (`Dockerfile.vercel`).
+
 ![Java](https://img.shields.io/badge/Java-25-blue)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.0.0-brightgreen)
 ![Docker](https://img.shields.io/badge/Docker-ready-blue)
